@@ -1,0 +1,13 @@
+All notable changes to this project will be documented in this file.
+
+## [v0.1.1](https://github.com/tanersener/smart-exception/releases/tag/v0.1.1) - 28-11-2021
+- Fixes issue [#4](https://github.com/tanersener/smart-exception/issues/4)
+
+## [v0.1.0](https://github.com/tanersener/smart-exception/releases/tag/v0.1.0) - 12-04-2020
+- First release for `Java` and `Android`
+- Builds shorter stack traces 
+- Does not include module name while printing a stack trace element
+- Customises how a stack trace element will be printed
+- Defines how native methods and closed source stack trace elements will be printed
+- Searches for a cause in an exception chain
+- Gets the cause of a throwable

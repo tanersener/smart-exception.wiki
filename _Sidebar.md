@@ -1,6 +1,6 @@
-[[Home]]
-[[Changelog]]
-[[Installing]]
-[[Java API|Java-API]]
+- [[Home]]
+- [[Changelog]]
+- [[Installing]]
+- [[Java API|Java-API]]
 
 

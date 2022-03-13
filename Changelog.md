@@ -1,6 +1,8 @@
 All notable changes to this project will be documented in this file.
 
-## [development](https://github.com/tanersener/smart-exception/releases/tag/v0.1.1)
+## development
+
+## [v0.2.0](https://github.com/tanersener/smart-exception/releases/tag/v0.2.0) - 13-03-2022
 - `ignoreModuleName` option negated and renamed as `printModuleName`
 - Adds `logback` support via the `logback` module, which includes `SmartExceptionConverter` throwable converter class
 - Fixes issue [#7](https://github.com/tanersener/smart-exception/issues/7)

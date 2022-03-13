@@ -6,17 +6,17 @@ Add SmartException dependency to your `build.gradle`.
 
 - Java 9 or later
 
-```
+```gradle
 dependencies {
-    implementation 'com.arthenica:smart-exception-java9:0.1.1'
+    implementation 'com.arthenica:smart-exception-java9:0.2.0'
 }
 ```
 
 - Java 7/8 or Android
 
-```
+```gradle
 dependencies {
-    implementation 'com.arthenica:smart-exception-java:0.1.1'
+    implementation 'com.arthenica:smart-exception-java:0.2.0'
 }
 ```
 
